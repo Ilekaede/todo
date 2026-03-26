@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1 class="title">TODO</h1>
+      <button class="theme-toggle" id="themeToggle" aria-label="テーマ切替">🌙</button>
+    </header>
+
+    <div class="input-area">
+      <button class="toggle-all" id="toggleAll" aria-label="すべて完了/未完了">❯</button>
+      <input
+        type="text"
+        class="new-todo"
+        id="newTodo"
+        placeholder="何をしますか？"
+        autocomplete="off"
+        maxlength="200"
+      >
+    </div>
+
+    <div class="todo-container" id="todoContainer">
+      <ul class="todo-list" id="todoList"></ul>
+
+      <div class="footer" id="footer">
+        <span class="count" id="count">0件残り</span>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">すべて</button>
+          <button class="filter-btn" data-filter="active">未完了</button>
+          <button class="filter-btn" data-filter="completed">完了済み</button>
+        </div>
+        <button class="clear-completed" id="clearCompleted">完了済みを削除</button>
+      </div>
+    </div>
+
+    <p class="hint">ダブルクリックで編集 · <kbd>Enter</kbd> で確定 · <kbd>Esc</kbd> でキャンセル</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
